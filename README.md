@@ -1,7 +1,6 @@
 # Mehmet Tugsuz
 
-M.S. Economics, Arizona State University (December 2026). I work on experiments, causal inference and product analytics in SQL, Python and R.
-
+M.S. Economics, Arizona State University (December 2026).
 My papers, teaching record and CV are at [tugsuz.github.io](https://tugsuz.github.io/).
 
 ## Projects
